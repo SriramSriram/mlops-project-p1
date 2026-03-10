@@ -1,0 +1,7 @@
+data/
+venv/
+__pycache__/
+*.pyc
+*.log
+.vscode/
+.ipynb_checkpoints/
